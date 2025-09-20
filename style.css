@@ -1,0 +1,61 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { background:#f5f5f5; color:#222; line-height:1.6; }
+
+/* Navbar */
+.navbar { display:flex; justify-content:space-between; align-items:center; padding:15px 50px; background:#111; color:#fff; }
+.navbar .logo { font-size:24px; }
+.navbar ul { list-style:none; display:flex; }
+.navbar ul li { margin-left:20px; }
+.navbar ul li a { color:#fff; text-decoration:none; }
+.navbar ul li a.active { border-bottom:2px solid cyan; }
+#darkModeToggle { background:none; border:none; color:#fff; font-size:20px; cursor:pointer; }
+
+/* Hero */
+.hero { position:relative; text-align:center; }
+.hero img { width:100%; height:80vh; object-fit:cover; }
+.hero-text { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#fff; }
+.hero-text h2 { font-size:50px; }
+.hero-text p { margin:20px 0; font-size:20px; }
+.btn { padding:10px 20px; background:cyan; color:#111; border-radius:5px; text-decoration:none; }
+
+/* Highlights / Services / Team */
+.highlights, .services, .team { padding:50px; text-align:center; }
+.card, .team-grid div, .service-grid div { background:#fff; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1); margin:20px; padding:20px; display:inline-block; vertical-align:top; }
+.card img, .team-grid img, .service-grid img { width:100%; height:200px; object-fit:cover; border-radius:10px; }
+
+/* Team */
+.team-grid { display:flex; justify-content:center; gap:20px; }
+.team-grid div { width:250px; }
+
+/* Service Grid */
+.service-grid { margin:20px auto; max-width:400px; text-align:center; }
+
+/* Contact */
+.contact form { display:flex; flex-direction:column; width:400px; margin:auto; gap:15px; }
+.contact input, .contact textarea { padding:10px; border:1px solid #ccc; border-radius:5px; }
+.contact button { background:cyan; border:none; padding:10px; cursor:pointer; border-radius:5px; }
+
+/* Footer */
+footer { text-align:center; padding:20px; background:#111; color:#fff; margin-top:40px; }
+
+/* Dark Mode */
+body.dark { background:#111; color:#eee; }
+body.dark .navbar { background:#222; }
+body.dark footer { background:#222; }
+.back-btn {
+  display: inline-block;
+  margin: 20px 0;
+  padding: 10px 15px;
+  background: cyan;
+  color: #111;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #00bcd4;
+  color: #fff;
+}
